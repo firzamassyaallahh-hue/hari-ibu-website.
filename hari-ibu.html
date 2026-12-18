@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8eaf0">
+<title>Untuk Ibu — Hari Ibu</title>
+<style>
+:root{--rose:#c65f7e;--deep:#71384e;--pink:#f8dce5;--cream:#fffaf6;--ink:#49333c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fffaf6,#fceaf0 55%,#f7e3e9);overflow-x:hidden}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:22px;padding:14px 10px;background:#fffaf0d9;backdrop-filter:blur(12px);border-bottom:1px solid #e9cbd5;font-family:Arial,sans-serif}nav a{color:var(--deep);text-decoration:none;font-size:13px;font-weight:700}
+.hero{min-height:90vh;display:grid;place-items:center;text-align:center;padding:70px 20px 90px;position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#f7cbd9;filter:blur(3px);z-index:-1;opacity:.45}
+.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:4px;color:var(--rose);text-transform:uppercase}
+h1{font-size:clamp(48px,10vw,88px);line-height:.98;margin:18px 0;color:var(--deep);font-weight:500}
+.hero p{font:16px/1.8 Arial,sans-serif;max-width:540px;margin:20px auto;color:#775b65}
+.btn{border:0;border-radius:30px;padding:14px 23px;background:var(--rose);color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 20px #b95d7d38;transition:.2s}.btn:hover{transform:translateY(-3px);background:var(--deep)}
+.floral{font-size:56px;display:inline-block;animation:sway 3s ease-in-out infinite;transform-origin:bottom center;margin:18px}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.petal{position:fixed;top:-35px;z-index:20;pointer-events:none;animation:fall linear forwards;opacity:.8}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+section{padding:75px 20px;max-width:1000px;margin:auto}.section-tag{text-align:center;font:700 11px Arial,sans-serif;letter-spacing:3px;color:var(--rose)}h2{text-align:center;font-size:clamp(30px,6vw,44px);font-weight:500;color:var(--deep);margin:12px 0 35px}
+.card{background:#ffffffb8;border:1px solid #efd5de;border-radius:24px;padding:clamp(22px,5vw,38px);box-shadow:0 15px 45px #7844560c}
+.story{font:16px/1.95 Arial,sans-serif;text-align:center;max-width:760px;margin:auto;color:#6c535d}
+.quote{font-size:clamp(23px,4vw,32px);line-height:1.5;text-align:center;color:var(--deep);font-style:italic}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:25px}.mini{background:#fff8fa;border:1px solid #f0d9e1;border-radius:18px;padding:22px;text-align:center}.mini b{display:block;margin:10px 0;color:var(--deep);font-size:18px}.mini p{font:14px/1.7 Arial,sans-serif;color:#765e67}
+label{display:block;font:700 13px Arial,sans-serif;margin:15px 0 7px}input,textarea{width:100%;border:1px solid #e7cbd5;border-radius:13px;padding:13px;font:15px Arial,sans-serif;background:#fffdfd;color:var(--ink);outline:none}input:focus,textarea:focus{border-color:var(--rose);box-shadow:0 0 0 3px #c65f7e18}textarea{min-height:115px;resize:vertical}.result{margin-top:18px;padding:18px;border-radius:16px;background:#fff3f6;display:none;font:15px/1.8 Arial,sans-serif;white-space:pre-wrap}
+.quizbox{max-width:650px;margin:auto}.qcount{font:700 12px Arial,sans-serif;color:var(--rose);letter-spacing:2px}.question{font-size:23px;line-height:1.4;margin:16px 0}.answers{display:grid;gap:10px}.answer{padding:14px;border:1px solid #e8cbd5;background:#fffafa;border-radius:14px;text-align:left;font:15px Arial,sans-serif;color:var(--ink);cursor:pointer}.answer:hover{border-color:var(--rose);background:#fff0f4}.answer:disabled{cursor:default}.feedback{font:14px/1.7 Arial,sans-serif;margin-top:15px;min-height:24px}.footer{text-align:center;padding:35px 15px 50px;font:13px Arial,sans-serif;color:#987986}
+@media(max-width:520px){nav{gap:13px}nav a{font-size:11px}.hero{min-height:82vh}}
+</style>
+</head>
+<body>
+<nav><a href="#cerita">TENTANG IBU</a><a href="#ucapan">UCAPAN</a><a href="#game">KUIS</a></nav>
+<header class="hero">
+  <div>
+    <div class="eyebrow">Sebuah halaman kecil untuk seseorang yang istimewa</div>
+    <div class="floral" aria-hidden="true">💐</div>
+    <h1>Untuk<br>Ibu</h1>
+    <p>Kasih sayang yang sering hadir dalam hal sederhana, tetapi berarti begitu besar. Hari ini, halaman ini dibuat khusus untuk Ibu.</p>
+    <button class="btn" onclick="document.querySelector('#ucapan').scrollIntoView({behavior:'smooth'})">Kirim ucapan untuk Ibu ↓</button>
+  </div>
+</header>
+
+<section id="cerita">
+  <div class="section-tag">LEBIH DARI SEKADAR KATA</div>
+  <h2>Terima kasih, Ibu</h2>
+  <div class="card">
+    <p class="story">Ibu adalah sosok yang sering memberikan perhatian melalui hal-hal kecil: menyiapkan kebutuhan, mengingatkan untuk berhati-hati, mendengarkan cerita, dan tetap mendukung saat keadaan tidak mudah. Tidak semua perjuangan Ibu terlihat, dan tidak semua rasa sayang bisa dijelaskan dengan kata-kata.</p>
+    <div class="quote" style="margin:28px 0 8px">“Rumah bukan hanya tempat untuk pulang, tetapi juga tentang kasih sayang Ibu yang selalu terasa.”</div>
+  </div>
+  <div class="grid">
+    <div class="mini"><span style="font-size:30px">🌷</span><b>Kesabaran</b><p>Ibu mengajarkan kita untuk terus belajar dan mencoba, meski tidak selalu mudah.</p></div>
+    <div class="mini"><span style="font-size:30px">🤍</span><b>Perhatian</b><p>Perhatian kecil dari Ibu sering menjadi hal besar yang membuat kita merasa diperhatikan.</p></div>
+    <div class="mini"><span style="font-size:30px">🌼</span><b>Dukungan</b><p>Dukungan Ibu membantu kita tumbuh lebih percaya diri dan berani melangkah.</p></div>
+  </div>
+</section>
+
+<section id="ucapan">
+  <div class="section-tag">TULISKAN DARI HATI</div>
+  <h2>Surat kecil untuk Ibu</h2>
+  <div class="card">
+    <p class="story" style="margin-bottom:20px">Isi nama dan pesanmu. Setelah itu, tekan tombol untuk membuat ucapan Hari Ibu yang bisa kamu salin atau bacakan langsung.</p>
+    <label for="nama">Namamu</label><input id="nama" placeholder="Contoh: Anakmu">
+    <label for="pesan">Pesan untuk Ibu</label><textarea id="pesan" placeholder="Terima kasih sudah selalu..."></textarea>
+    <button class="btn" style="margin-top:16px" onclick="buatUcapan()">Buat ucapan ♡</button>
+    <div class="result" id="hasil"></div>
+    <button class="btn" id="salin" style="display:none;margin-top:12px;background:#805064" onclick="salinUcapan()">Salin ucapan</button>
+  </div>
+</section>
+
+<section id="game">
+  <div class="section-tag">MAIN SAMBIL MENGINGAT IBU</div>
+  <h2>Kuis Hari Ibu</h2>
+  <div class="card quizbox">
+    <div class="qcount" id="qcount">PERTANYAAN 1 DARI 5</div>
+    <div class="question" id="question">Apa salah satu cara sederhana menunjukkan rasa sayang kepada Ibu?</div>
+    <div class="answers" id="answers"></div>
+    <div class="feedback" id="feedback" aria-live="polite"></div>
+    <button class="btn" id="next" style="display:none;margin-top:15px" onclick="lanjut()">Pertanyaan berikutnya →</button>
+  </div>
+</section>
+<footer class="footer">Dibuat dengan penuh rasa sayang · Selamat Hari Ibu 🌷</footer>
+
+<script>
+let teksUcapan='';
+function buatUcapan(){
+ const nama=document.getElementById('nama').value.trim()||'Anakmu';
+ const pesan=document.getElementById('pesan').value.trim()||'Terima kasih untuk semua kasih sayang, doa, dan perhatian Ibu.';
+ teksUcapan=`Selamat Hari Ibu, Ibu! 🌷\n\n${pesan}\n\nSemoga Ibu selalu sehat, bahagia, dan diberi banyak kebaikan. Aku sayang Ibu.\n\nDengan sayang,\n${nama}`;
+ const box=document.getElementById('hasil');box.textContent=teksUcapan;box.style.display='block';document.getElementById('salin').style.display='inline-block';
+}
+async function salinUcapan(){try{await navigator.clipboard.writeText(teksUcapan);document.getElementById('salin').textContent='Berhasil disalin ✓'}catch(e){document.getElementById('salin').textContent='Salin tidak tersedia di browser ini';}}
+const questions=[
+ {q:'Apa salah satu cara sederhana menunjukkan rasa sayang kepada Ibu?',a:['Membantu pekerjaan rumah','Membiarkan semua pekerjaan untuk Ibu','Tidak mendengarkan nasihat','Menunggu hari hadiah saja'],c:0,why:'Membantu pekerjaan rumah adalah bentuk perhatian yang bisa dilakukan sehari-hari.'},
+ {q:'Mengapa kita sebaiknya mendengarkan cerita Ibu?',a:['Supaya bisa menyela','Karena menghargai perasaan dan ceritanya','Agar cepat mengganti topik','Supaya tidak perlu menjawab'],c:1,why:'Mendengarkan dengan baik menunjukkan bahwa kita menghargai Ibu.'},
+ {q:'Apa yang bisa kita ucapkan ketika Ibu membantu kita?',a:['Tidak perlu berkata apa-apa','Nanti saja','Terima kasih, Bu','Itu memang tugas Ibu'],c:2,why:'Ucapan terima kasih sederhana dapat membuat orang lain merasa dihargai.'},
+ {q:'Jika Ibu sedang beristirahat, sikap yang baik adalah…',a:['Membuat keributan','Mengganggunya terus','Meminta banyak hal','Memberinya waktu untuk beristirahat'],c:3,why:'Memberi waktu istirahat adalah salah satu bentuk kepedulian.'},
+ {q:'Apa makna Hari Ibu yang paling tepat?',a:['Waktu untuk menghargai kasih sayang dan peran Ibu','Hari untuk meminta hadiah','Hari untuk tidak membantu di rumah','Hari yang hanya dirayakan dengan barang mahal'],c:0,why:'Hari Ibu menjadi pengingat untuk menghargai dan menyayangi Ibu.'}
+];
+let current=0,score=0,locked=false;
+function render(){
+ locked=false;let q=questions[current];document.getElementById('qcount').textContent=`PERTANYAAN ${current+1} DARI ${questions.length}`;document.getElementById('question').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';
+ let area=document.getElementById('answers');area.innerHTML='';
+ q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>jawab(i);area.appendChild(b)});
+}
+function jawab(i){
+ if(locked)return;locked=true;let q=questions[current];if(i===q.c)score++;
+ [...document.querySelectorAll('.answer')].forEach((b,n)=>{b.disabled=true;if(n===q.c)b.style.borderColor='#6c9c78';});
+ document.getElementById('feedback').textContent=(i===q.c?'Benar! 🌷 ':'Belum tepat. Tidak apa-apa! ')+q.why;
+ document.getElementById('next').textContent=current===questions.length-1?'Lihat hasil ✨':'Pertanyaan berikutnya →';document.getElementById('next').style.display='inline-block';
+}
+function lanjut(){
+ if(current<questions.length-1){current++;render();return;}
+ document.getElementById('qcount').textContent='KUIS SELESAI';document.getElementById('question').textContent=`Kamu mendapat ${score} dari ${questions.length} jawaban benar!`;document.getElementById('answers').innerHTML='🌸 Terima kasih sudah ikut kuis. Jangan lupa tunjukkan rasa sayang kepada Ibu setiap hari.';document.getElementById('feedback').textContent='';document.getElementById('next').textContent='Ulangi kuis';document.getElementById('next').onclick=()=>{current=0;score=0;document.getElementById('next').onclick=lanjut;render()};
+}
+render();
+function bungaJatuh(){const el=document.createElement('div');el.className='petal';el.textContent=['🌸','🌷','✿','🌼'][Math.floor(Math.random()*4)];el.style.left=Math.random()*100+'vw';el.style.fontSize=(14+Math.random()*16)+'px';el.style.animationDuration=(6+Math.random()*6)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),12500)}
+setInterval(bungaJatuh,900);
+</script>
+</body>
+</html>
